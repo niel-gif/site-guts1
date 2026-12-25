@@ -1,9 +1,307 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100e0e"><title>Comandos — Guts Hub</title><link rel="icon" href="assets/guts-mark.svg"><link rel="stylesheet" href="styles.css"></head><body><header class="top"><a class="brand" href="index.html"><img src="assets/guts-mark.svg" alt=""><span>GUTS <small>HUB</small></span></a><button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button><nav>
-<a href="index.html">Início</a>
-<a href="sistema.html">Sistema</a>
-<a href="comandos.html">Comandos</a>
-<a href="batalhas.html">Batalhas</a>
-<a href="comunidade.html">Comunidade</a>
-<a href="novidades.html">Atualizações</a>
-<a href="suporte.html">Suporte</a>
-</nav><a class="nav-cta" href="comandos.html">Explorar <span>↗</span></a></header><main class="inner"><p class="eyebrow"><i></i> MANUAL DO BOT</p><h1 class="page-title">CENTRAL DE <em>COMANDOS.</em></h1><p class="lead narrow">Atalhos para encontrar rapidamente as funções do Guts. A lista abaixo é uma base inicial e pode ser ampliada conforme os comandos ativos do bot.</p><div class="toolbar"><input id="search" type="search" placeholder="Pesquisar comando..." aria-label="Pesquisar comando"><select id="filter" aria-label="Filtrar categoria"><option value="all">Todas as categorias</option><option value="principal">Principal</option><option value="diversao">Diversão</option><option value="evento">Evento</option></select></div><div class="command-list" id="commands"><article class="command" data-category="principal"><div><span class="tag">PRINCIPAL</span><h3>.guts</h3><p>Abre o menu principal do Guts Bot.</p></div><button class="copy" data-copy=".guts">Copiar</button></article><article class="command" data-category="principal"><div><span class="tag">ATALHO</span><h3>.yuki</h3><p>Atalho legado que direciona para o Guts.</p></div><button class="copy" data-copy=".yuki">Copiar</button></article><article class="command" data-category="diversao"><div><span class="tag">DIVERSÃO</span><h3>.batalha</h3><p>Comando demonstrativo da área de batalha.</p></div><button class="copy" data-copy=".batalha">Copiar</button></article><article class="command" data-category="diversao"><div><span class="tag">DIVERSÃO</span><h3>.forca</h3><p>Comando demonstrativo de jogo da forca.</p></div><button class="copy" data-copy=".forca">Copiar</button></article><article class="command" data-category="evento"><div><span class="tag">EVENTO</span><h3>.natal</h3><p>Área do evento de Natal, disponível apenas durante o período do evento.</p></div><button class="copy" data-copy=".natal">Copiar</button></article></div><p class="notice">Atenção: confirme no próprio bot quais comandos estão ativos na versão atual. Esta página não altera nem executa comandos no WhatsApp.</p></main><footer><a class="brand" href="index.html"><img src="assets/guts-mark.svg" alt=""><span>GUTS <small>HUB</small></span></a><p>© 2026 Guts Hub.</p><div class="foot-links"><a href="contato.html">Contato</a><a href="suporte.html">Suporte</a></div></footer><script src="script.js"></script></body></html>
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#100e0e">
+  <title>Comandos — Guts Hub</title>
+  <link rel="icon" href="assets/guts-mark.svg">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 30px 0;
+    }
+    .toolbar input, .toolbar select {
+      padding: 13px 16px;
+      border: 1px solid #393333;
+      border-radius: 8px;
+      background: #171414;
+      color: #fff;
+      font: inherit;
+    }
+    .toolbar input { flex: 1; min-width: 220px; }
+    .toolbar select { min-width: 180px; }
+    .command-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 14px;
+    }
+    .command {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 18px;
+      border: 1px solid #302a2a;
+      border-radius: 10px;
+      background: #171414;
+    }
+    .command h3 {
+      margin: 8px 0;
+      overflow-wrap: anywhere;
+    }
+    .command p {
+      margin: 0;
+      color: #aaa;
+      font-size: .88rem;
+    }
+    .tag {
+      color: #d9a65b;
+      font-size: .68rem;
+      letter-spacing: 1px;
+    }
+    .copy {
+      border: 1px solid #55432d;
+      border-radius: 6px;
+      background: transparent;
+      color: #e8bd7c;
+      padding: 9px 12px;
+      cursor: pointer;
+    }
+    .copy:hover {
+      background: #302419;
+    }
+    .empty {
+      color: #aaa;
+      padding: 25px 0;
+      grid-column: 1/-1;
+    }
+    .count {
+      color: #aaa;
+      margin-bottom: 16px;
+      font-size: .9rem;
+    }
+  </style>
+</head>
+
+<body>
+<header class="top">
+  <a class="brand" href="index.html">
+    <img src="assets/guts-mark.svg" alt="">
+    <span>GUTS <small>HUB</small></span>
+  </a>
+
+  <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="sistema.html">Sistema</a>
+    <a href="comandos.html">Comandos</a>
+    <a href="batalhas.html">Batalhas</a>
+    <a href="comunidade.html">Comunidade</a>
+    <a href="novidades.html">Atualizações</a>
+    <a href="suporte.html">Suporte</a>
+  </nav>
+
+  <a class="nav-cta" href="comandos.html">Explorar <span>↗</span></a>
+</header>
+
+<main class="inner">
+  <p class="eyebrow"><i></i> MANUAL DO BOT</p>
+
+  <h1 class="page-title">CENTRAL DE <em>COMANDOS.</em></h1>
+
+  <p class="lead narrow">
+    Explore os comandos do Guts Bot. Pesquise, filtre por categoria
+    e copie os comandos diretamente para usar no WhatsApp.
+  </p>
+
+  <div class="toolbar">
+    <input
+      id="search"
+      type="search"
+      placeholder="Pesquisar comando..."
+      aria-label="Pesquisar comando"
+    >
+
+    <select id="filter" aria-label="Filtrar categoria">
+      <option value="all">Todas as categorias</option>
+      <option value="geral">Geral</option>
+      <option value="admin">Administração</option>
+      <option value="jogos">Jogos</option>
+      <option value="guts">Guts RPG</option>
+      <option value="sense">Sense Life</option>
+      <option value="midia">Mídia e conversão</option>
+      <option value="social">Interação social</option>
+      <option value="natal">Natal</option>
+      <option value="dev">Desenvolvedor</option>
+    </select>
+  </div>
+
+  <p class="count" id="count"></p>
+  <div class="command-list" id="commands"></div>
+</main>
+
+<footer>
+  <a class="brand" href="index.html">
+    <img src="assets/guts-mark.svg" alt="">
+    <span>GUTS <small>HUB</small></span>
+  </a>
+  <p>© 2026 Guts Hub.</p>
+  <div class="foot-links">
+    <a href="contato.html">Contato</a>
+    <a href="suporte.html">Suporte</a>
+  </div>
+</footer>
+
+<script>
+const groups = {
+  geral: [
+    "guts", "ajuda", "hello", "help", "many", "ola", "olá",
+    "idioma", "language", "ping", "changelog", "licenca",
+    "license", "licença", "responder", "bug", "sugerir",
+    "sugestao"
+  ],
+
+  admin: [
+    "admins", "antispam", "autoban", "ban", "demote",
+    "promote", "mute", "unmute", "warn", "rules",
+    "linkblock", "cleanmsg", "close", "open", "fechar",
+    "todos", "add", "welcome", "cargo", "niver"
+  ],
+
+  jogos: [
+    "amogus", "counting", "forca", "minas", "flag",
+    "sairminas", "velha", "sairvelha", "roll",
+    "catch", "adivinhação", "caçar", "caçafantasma",
+    "ghosthunt"
+  ],
+
+  guts: [
+    "rpg", "perfil", "ship"
+  ],
+
+  sense: [
+    "sense", "senseaceitar", "senseatacar", "sensepoder",
+    "sensedefender", "sensestatus", "sensefugir",
+    "sensecarteira", "sensecoins", "sensediario",
+    "senseloja", "sensecomprar", "senseinventario",
+    "sensetitulo", "sensemissao", "senseconquistas"
+  ],
+
+  midia: [
+    "f", "baixar-foto", "video", "audio", "play",
+    "playv", "mp3", "mp4", "transcrever", "v2a",
+    "v2g", "g2v", "f2p", "p2f"
+  ],
+
+  social: [
+    "actiontheme", "abracar", "abraçar", "beijar",
+    "tapa", "cafune", "cafuné", "cutucar", "morder",
+    "chutar", "socar", "cócegas", "cocegas", "acenar",
+    "dançar", "dancar", "matar", "cumprimentar",
+    "hug", "kiss", "slap", "pat", "poke", "bite",
+    "kick", "punch", "tickle", "wave", "dance",
+    "kill", "handshake", "quote", "brat", "brat2",
+    "classico", "simples", "desmot", "papa"
+  ],
+
+  natal: [
+    "natal", "presente", "moedas", "missao", "loja",
+    "comprar", "colecao", "titulos", "titulo",
+    "equipar", "ranking", "raridades"
+  ],
+
+  dev: [
+    "jid", "lid", "dev", "devhelp", "devowner",
+    "devstatus", "devchat", "devplugins", "devcheck",
+    "devid", "devuptime"
+  ]
+};
+
+const labels = {
+  geral: "GERAL",
+  admin: "ADMINISTRAÇÃO",
+  jogos: "JOGOS",
+  guts: "GUTS RPG",
+  sense: "SENSE LIFE",
+  midia: "MÍDIA",
+  social: "INTERAÇÃO SOCIAL",
+  natal: "EVENTO DE NATAL",
+  dev: "DESENVOLVEDOR"
+};
+
+const commands = document.getElementById("commands");
+const search = document.getElementById("search");
+const filter = document.getElementById("filter");
+const count = document.getElementById("count");
+
+const allCommands = Object.entries(groups).flatMap(([category, items]) =>
+  items.map(name => ({ name, category }))
+);
+
+function render() {
+  const term = search.value.trim().toLowerCase();
+  const category = filter.value;
+
+  const filtered = allCommands.filter(command => {
+    const matchesName = command.name.toLowerCase().includes(term);
+    const matchesCategory =
+      category === "all" || command.category === category;
+
+    return matchesName && matchesCategory;
+  });
+
+  commands.innerHTML = "";
+
+  count.textContent =
+    `${filtered.length} comando(s) encontrado(s)`;
+
+  if (!filtered.length) {
+    commands.innerHTML =
+      '<p class="empty">Nenhum comando encontrado.</p>';
+    return;
+  }
+
+  filtered.forEach(command => {
+    const card = document.createElement("article");
+    card.className = "command";
+
+    const info = document.createElement("div");
+
+    const tag = document.createElement("span");
+    tag.className = "tag";
+    tag.textContent = labels[command.category];
+
+    const title = document.createElement("h3");
+    title.textContent = "." + command.name;
+
+    const description = document.createElement("p");
+    description.textContent = "Comando disponível no Guts Bot.";
+
+    info.append(tag, title, description);
+
+    const button = document.createElement("button");
+    button.className = "copy";
+    button.textContent = "Copiar";
+    button.type = "button";
+
+    button.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("." + command.name);
+        button.textContent = "Copiado!";
+        setTimeout(() => button.textContent = "Copiar", 1400);
+      } catch {
+        button.textContent = "Erro ao copiar";
+        setTimeout(() => button.textContent = "Copiar", 1400);
+      }
+    });
+
+    card.append(info, button);
+    commands.appendChild(card);
+  });
+}
+
+search.addEventListener("input", render);
+filter.addEventListener("change", render);
+
+render();
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
