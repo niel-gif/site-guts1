@@ -1,3 +1,46 @@
-const toggle=document.getElementById('menuToggle'),nav=document.getElementById('nav');toggle.addEventListener('click',()=>{nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(nav.classList.contains('open')));toggle.textContent=nav.classList.contains('open')?'×':'☰'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.textContent='☰'}));
-const search=document.getElementById('commandSearch'),filters=document.getElementById('filters');let category='todos';function applyFilters(){let count=0;document.querySelectorAll('.command').forEach(item=>{const show=(category==='todos'||item.dataset.category===category)&&item.textContent.toLowerCase().includes(search.value.toLowerCase());item.hidden=!show;if(show)count++});document.getElementById('noResults').hidden=count>0}search.addEventListener('input',applyFilters);filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{filters.querySelectorAll('button').forEach(x=>x.classList.remove('active'));b.classList.add('active');category=b.dataset.filter;applyFilters()}));
-const toast=document.getElementById('toast');let timer;document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);toast.textContent=b.dataset.copy+' copiado!'}catch{toast.textContent='Não foi possível copiar automaticamente.'}toast.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>toast.classList.remove('show'),1800)}));document.getElementById('year').textContent=new Date().getFullYear();
+const toggle = document.getElementById('menuToggle');
+const nav = document.getElementById('nav');
+
+toggle.addEventListener('click', () => {
+  const isOpen = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', String(isOpen));
+  toggle.textContent = isOpen ? '×' : '☰';
+});
+
+nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  nav.classList.remove('open');
+  toggle.setAttribute('aria-expanded', 'false');
+  toggle.textContent = '☰';
+}));
+
+const search = document.getElementById('commandSearch');
+const commands = [...document.querySelectorAll('.command')];
+const noResults = document.getElementById('noResults');
+
+search.addEventListener('input', () => {
+  const term = search.value.trim().toLowerCase();
+  let visible = 0;
+  commands.forEach(command => {
+    const match = command.textContent.toLowerCase().includes(term);
+    command.hidden = !match;
+    if (match) visible++;
+  });
+  noResults.hidden = visible > 0;
+});
+
+const toast = document.getElementById('toast');
+let toastTimer;
+
+document.querySelectorAll('[data-copy]').forEach(button => {
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(button.dataset.copy);
+      toast.textContent = `${button.dataset.copy} copiado!`;
+    } catch {
+      toast.textContent = 'Não foi possível copiar automaticamente.';
+    }
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 1800);
+  });
+});

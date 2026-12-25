@@ -1,19 +1,23 @@
-# Guts Hub — Dark Fantasy
+# Guts Hub — versão 2
 
-Site estático responsivo com identidade dark fantasy original: preto, tons de ferro, vermelho escuro e pergaminho. A direção visual é inspirada em fantasia medieval sombria, sem usar artes oficiais ou personagens protegidos.
+Site estático do Guts Bot, preparado para deploy na Vercel.
 
-## Publicar na Vercel
-1. Extraia o ZIP.
-2. Envie os arquivos da pasta para a raiz de um repositório GitHub.
-3. Entre em https://vercel.com/ e conecte o GitHub.
-4. Use **Add New → Project**, importe o repositório e mantenha as configurações padrão.
-5. Clique em **Deploy**. Não precisa de build command nem framework.
+## Arquivos
+- `index.html`: conteúdo e estrutura.
+- `styles.css`: visual responsivo.
+- `script.js`: menu mobile, busca e cópia de comandos.
+- `assets/hero-guts.png`: arte original de destaque.
+- `assets/guts-mark.svg`: ícone do site.
 
-## Personalização
-- Comandos e descrições: seção `#comandos` em `index.html`.
-- Novidades: seção `#novidades`.
-- Contato: substitua `suporte@gutshub.example` pelo endereço real.
-- Categorias aceitas nos comandos: `utilidades`, `jogos`, `sistema`.
+## Publicação
+O projeto não exige framework nem etapa de build. Na Vercel, use:
+- Framework Preset: Other
+- Root Directory: `./`
+- Build Command: vazio
+- Output Directory: vazio
 
-## Painel
-O painel é uma prévia visual. Ainda não controla o ManyBot. Para conectar o bot, será necessário desenvolver uma API/backend protegido e autenticação. Nunca coloque tokens ou credenciais do WhatsApp no código do navegador.
+## Antes de divulgar
+- Suporte oficial: grupo WhatsApp, contato privado e gutsbot91@gmail.com.
+- Atualize o catálogo com a lista real de comandos ativos.
+- O painel é apenas uma prévia visual; não controla o ManyBot.
+- Não coloque tokens, QR codes ou credenciais do WhatsApp no frontend.
