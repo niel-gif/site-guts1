@@ -1,23 +1,7 @@
-# Guts Hub — versão 2
+# Guts Hub — versão 4
+Site estático com navegação temática Guts e páginas separadas.
 
-Site estático do Guts Bot, preparado para deploy na Vercel.
+Páginas: Início, Sistema, Comandos, Batalhas, Comunidade, Atualizações e Suporte.
+Arquivos `.html` funcionam diretamente na Vercel. O painel antigo permanece como demonstração, sem integração com o ManyBot.
 
-## Arquivos
-- `index.html`: conteúdo e estrutura.
-- `styles.css`: visual responsivo.
-- `script.js`: menu mobile, busca e cópia de comandos.
-- `assets/hero-guts.png`: arte original de destaque.
-- `assets/guts-mark.svg`: ícone do site.
-
-## Publicação
-O projeto não exige framework nem etapa de build. Na Vercel, use:
-- Framework Preset: Other
-- Root Directory: `./`
-- Build Command: vazio
-- Output Directory: vazio
-
-## Antes de divulgar
-- Suporte oficial: grupo WhatsApp, contato privado e gutsbot91@gmail.com.
-- Atualize o catálogo com a lista real de comandos ativos.
-- O painel é apenas uma prévia visual; não controla o ManyBot.
-- Não coloque tokens, QR codes ou credenciais do WhatsApp no frontend.
+Para publicar: extraia o ZIP, envie os arquivos e a pasta `assets` para a raiz do repositório GitHub conectado à Vercel e confirme o commit.

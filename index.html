@@ -1,125 +1,16 @@
 <!doctype html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0b0c">
-  <meta name="description" content="Guts Hub — a central do Guts Bot. Comandos, novidades e informações do projeto.">
-  <title>Guts Hub — Central do Guts Bot</title>
-  <link rel="icon" href="assets/guts-mark.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="grain" aria-hidden="true"></div>
-  <header class="topbar">
-    <a class="brand" href="#inicio" aria-label="Guts Hub, início">
-      <span class="brand-mark">G</span>
-      <span class="brand-name">GUTS<span>HUB</span><small>A força por trás da resenha.</small></span>
-    </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    <nav id="nav">
-      <a href="#inicio">Início</a>
-      <a href="#comandos">Comandos</a>
-      <a href="#projeto">O projeto</a>
-      <a href="#novidades">Novidades</a>
-      <a class="nav-cta" href="#suporte">Suporte</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="inicio">
-      <div class="hero-art" role="img" aria-label="Guerreiro solitário diante de um castelo sob uma lua vermelha"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-copy">
-        <div class="eyebrow"><span></span> CENTRAL DO GUTS BOT</div>
-        <p class="overline">UM PROJETO FEITO PRA RESENHA</p>
-        <h1>FORJADO<br>NA <em>ESCURIDÃO.</em></h1>
-        <p class="lead">O ponto de encontro do Guts. Encontre informações, consulte comandos e acompanhe o que muda no projeto.</p>
-        <div class="actions">
-          <a class="button primary" href="#comandos">Ver comandos <span>↗</span></a>
-          <a class="button ghost" href="#projeto">Conhecer o Guts</a>
-        </div>
-        <div class="hero-foot"><span>GUTS HUB</span><i></i><span>BRASIL</span><i></i><span>DESDE 2026</span></div>
-      </div>
-      <div class="hero-caption">01 — A CENTRAL OFICIAL</div>
-    </section>
-
-    <div class="ticker" aria-label="Guts Hub, bot system, comunidade">
-      <div>GUTS HUB <b>✦</b> BOT SYSTEM <b>✦</b> FEITO PRA RESENHA <b>✦</b> GUTS HUB <b>✦</b> BOT SYSTEM <b>✦</b></div>
-    </div>
-
-    <section class="section" id="projeto">
-      <div class="section-head">
-        <div><div class="eyebrow">01 / SOBRE O PROJETO</div><h2>SEM ENROLAÇÃO.<br><em>SÓ O NECESSÁRIO.</em></h2></div>
-        <p>Um espaço simples pra reunir o que importa sobre o Guts Bot — sem informação inventada e sem complicação.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature"><span class="feature-no">A</span><div class="feature-icon">⌘</div><h3>Comandos</h3><p>Consulte os comandos que já foram confirmados para o bot.</p></article>
-        <article class="feature"><span class="feature-no">B</span><div class="feature-icon">◈</div><h3>Atualizações</h3><p>Acompanhe mudanças e novidades publicadas no projeto.</p></article>
-        <article class="feature"><span class="feature-no">C</span><div class="feature-icon">✧</div><h3>Identidade Guts</h3><p>Uma central com a estética e a personalidade do projeto.</p></article>
-      </div>
-    </section>
-
-    <section class="section commands-section" id="comandos">
-      <div class="section-head">
-        <div><div class="eyebrow">02 / CATÁLOGO</div><h2>COMANDOS DO <em>GUTS.</em></h2></div>
-        <p>A lista será ampliada conforme os comandos ativos forem conferidos.</p>
-      </div>
-      <label class="search">⌕ <input id="commandSearch" type="search" placeholder="Buscar comando..." aria-label="Buscar comando"></label>
-      <div class="command-list" id="commandList">
-        <article class="command" data-category="principal">
-          <div><span class="command-tag">MENU PRINCIPAL</span><strong>.guts</strong><p>Abre o menu principal do Guts Bot.</p></div>
-          <button type="button" data-copy=".guts">Copiar comando</button>
-        </article>
-      </div>
-      <p class="small-note" id="noResults" hidden>Nenhum comando encontrado.</p>
-      <p class="small-note">Outros comandos serão adicionados depois de conferirmos a lista ativa do bot.</p>
-    </section>
-
-    <section class="section updates-section" id="novidades">
-      <div class="section-head">
-        <div><div class="eyebrow">03 / REGISTRO</div><h2>DIÁRIO DE <em>BORDO.</em></h2></div>
-        <p>O que acontece no Guts Hub, sem contadores ou estatísticas inventadas.</p>
-      </div>
-      <article class="update">
-        <div class="update-date"><b>25</b><span>DEZ · 2026</span></div>
-        <div class="update-copy"><span class="update-label">SITE</span><h3>Uma nova versão do Hub.</h3><p>Identidade visual renovada, arte original na página inicial e estrutura preparada para receber os canais oficiais e a lista completa de comandos.</p></div>
-        <span class="update-index">001</span>
-      </article>
-    </section>
-
-    <section class="section support-section" id="suporte">
-      <div class="support-card">
-        <div><div class="eyebrow">04 / SUPORTE</div><h2>PRECISOU DE AJUDA?<br><em>CHAMA A GENTE.</em></h2>
-          <p>Entre no grupo oficial da comunidade ou fale diretamente com o responsável pelo Guts Bot. Se preferir, envie um e-mail.</p>
-          <div class="actions support-actions">
-            <a class="button primary" href="https://chat.whatsapp.com/GjW6s14X4IhFCrDg4vIMxe?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener noreferrer">Grupo do WhatsApp ↗</a>
-            <a class="button ghost" href="https://wa.me/5516994620899" target="_blank" rel="noopener noreferrer">Contato privado ↗</a>
-            <a class="button ghost" href="mailto:gutsbot91@gmail.com">E-mail ↗</a>
-          </div>
-        </div>
-        <div class="support-stamp"><span>G</span><small>GUTS<br>HUB</small></div>
-      </div>
-    </section>
-
-    <section class="section panel-section" id="painel">
-      <div class="section-head">
-        <div><div class="eyebrow">05 / PRÓXIMOS PASSOS</div><h2>O HUB VAI <em>EVOLUIR.</em></h2></div>
-        <p>O painel de controle ainda não está conectado ao ManyBot.</p>
-      </div>
-      <div class="panel-note"><span class="panel-dot"></span><div><strong>Prévia de interface</strong><p>Esta área é apenas visual. Uma integração real exigirá backend seguro e autenticação — nunca coloque credenciais do WhatsApp no site.</p></div><span class="demo-label">DEMO</span></div>
-    </section>
-  </main>
-
-  <footer>
-    <a class="brand" href="#inicio"><span class="brand-mark">G</span><span class="brand-name">GUTS<span>HUB</span><small>A força por trás da resenha.</small></span></a>
-    <span>DESENVOLVIDO POR ARIEL · GUTS BOT</span>
-    <a href="#inicio">VOLTAR AO TOPO ↑</a>
-  </footer>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="script.js"></script>
-</body>
-</html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100e0e"><meta name="description" content="Guts Hub — central oficial do Guts Bot."><title>Guts Hub — Central oficial</title><link rel="icon" href="assets/guts-mark.svg"><link rel="stylesheet" href="styles.css"></head>
+<body><header class="top"><a class="brand" href="index.html"><img src="assets/guts-mark.svg" alt=""><span>GUTS <small>HUB</small></span></a><button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button><nav>
+<a href="index.html">Início</a>
+<a href="sistema.html">Sistema</a>
+<a href="comandos.html">Comandos</a>
+<a href="batalhas.html">Batalhas</a>
+<a href="comunidade.html">Comunidade</a>
+<a href="novidades.html">Atualizações</a>
+<a href="suporte.html">Suporte</a>
+</nav><a class="nav-cta" href="comandos.html">Explorar <span>↗</span></a></header>
+<main><section class="hero"><div class="hero-copy"><p class="eyebrow"><i></i> CENTRAL OFICIAL DO GUTS BOT</p><h1>FEITO PRA<br><em>IR ALÉM.</em></h1><p class="lead">Ferramentas, comandos e suporte em um só lugar. Entre, explore e descubra o que o Guts pode fazer.</p><div class="actions"><a class="btn primary" href="comandos.html">Ver comandos <span>↗</span></a><a class="btn ghost" href="suporte.html">Central de suporte</a></div><div class="hero-meta"><span>WHATSAPP BOT</span><b>•</b><span>GUTS HUB</span><b>•</b><span>DESDE A BASE</span></div></div><div class="hero-art"><img src="assets/hero-guts.png" alt="Arte original em estilo fantasia sombria para o Guts Hub"><div class="art-stamp">G<br><small>GUTS BOT</small></div></div></section>
+<section class="ticker"><span>GUTS HUB</span> ✦ <span>COMANDOS</span> ✦ <span>SUPORTE</span> ✦ <span>COMUNIDADE</span> ✦ <span>GUTS HUB</span></section>
+<section class="section"><div class="section-head"><p class="eyebrow">NAVEGAÇÃO</p><h2>O QUE VOCÊ <em>PROCURA?</em></h2><p>Escolha uma área e vá direto ao ponto.</p></div><div class="cards"><a class="feature" href="comandos.html"><span class="num">01 / COMANDOS</span><h3>Comandos</h3><p>Consulte os atalhos e veja como usar cada função.</p><b>Explorar <span>↗</span></b></a><a class="feature" href="novidades.html"><span class="num">02 / ATUALIZAÇÕES</span><h3>Novidades</h3><p>Acompanhe mudanças, melhorias e avisos do projeto.</p><b>Ver atualizações <span>↗</span></b></a><a class="feature" href="batalhas.html"><span class="num">03 / COMBATE</span><h3>Batalhas</h3><p>Conheça a área de combate e seus modos.</p><b>Entrar <span>↗</span></b></a><a class="feature" href="comunidade.html"><span class="num">04 / COMUNIDADE</span><h3>Comunidade</h3><p>Encontre os canais oficiais da comunidade.</p><b>Participar <span>↗</span></b></a><a class="feature" href="suporte.html"><span class="num">05 / AJUDA</span><h3>Suporte</h3><p>Encontre os canais oficiais para pedir ajuda.</p><b>Obter ajuda <span>↗</span></b></a></div></section>
+<section class="quote"><p>“A força não está no barulho.<br><em>Está em continuar construindo.</em>”</p><span>— GUTS HUB</span></section></main>
+<footer><a class="brand" href="index.html"><img src="assets/guts-mark.svg" alt=""><span>GUTS <small>HUB</small></span></a><p>Uma central feita para a comunidade do Guts Bot.</p><div class="foot-links"><a href="comandos.html">Comandos</a><a href="contato.html">Contato</a><a href="suporte.html">Suporte</a></div><small>© 2026 Guts Hub. Projeto independente.</small></footer><script src="script.js"></script></body></html>
