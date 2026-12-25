@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="Guts Hub — central oficial do bot Guts.">
+<title>GUTS HUB — Central oficial</title>
+<link rel="icon" href="assets/guts-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain"></div><header class="topbar"><a class="brand" href="#inicio"><span class="mark">G</span> GUTS<span>HUB</span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+<nav id="nav"><a href="#recursos">Recursos</a><a href="#comandos">Comandos</a><a href="#novidades">Novidades</a><a href="#suporte">Suporte</a><a class="nav-cta" href="#painel">Painel ↗</a></nav></header>
+<main>
+<section class="hero section" id="inicio"><div class="hero-copy"><div class="eyebrow"><i></i> CENTRAL OFICIAL DO BOT</div>
+<h1>FORJADO<br>NA <em>ESCURIDÃO.</em></h1><p class="lead">O centro de comando do Guts. Explore recursos, encontre comandos, acompanhe atualizações e acesse a central de suporte.</p>
+<div class="actions"><a class="button primary" href="#comandos">Explorar comandos <b>↗</b></a><a class="button ghost" href="#recursos">Conhecer o projeto</a></div>
+<div class="meta">GUTS PROJECT <b>◆</b> WEB HUB 01.0 <b>◆</b> BRASIL</div></div>
+<div class="sigil" aria-label="Emblema original do Guts"><div class="sigil-circle c1"></div><div class="sigil-circle c2"></div><div class="blade"></div><div class="rune">G</div><div class="sigil-caption">DISCIPLINA · FORÇA · CONTROLE</div><span class="sigil-number">NO. 001</span></div></section>
+<div class="marquee"><span>GUTS HUB　✦　DARK FANTASY　✦　BOT SYSTEM　✦　GUTS HUB　✦　DARK FANTASY　✦　BOT SYSTEM　✦　</span></div>
+<section class="section" id="recursos"><div class="heading"><div><div class="eyebrow">I — O HUB</div><h2>UM MUNDO. <em>UM SÓ LUGAR.</em></h2></div><p>As ferramentas e informações do Guts reunidas em uma central simples e direta.</p></div>
+<div class="cards"><article class="card"><div class="icon">⌘</div><small>01 / UTILIDADES</small><h3>Comandos</h3><p>Pesquise comandos e descubra como usar cada recurso do bot.</p><a href="#comandos">Explorar ↗</a></article>
+<article class="card"><div class="icon">◈</div><small>02 / REGISTROS</small><h3>Novidades</h3><p>Acompanhe melhorias, correções e novos recursos do projeto.</p><a href="#novidades">Ver registros ↗</a></article>
+<article class="card"><div class="icon">✧</div><small>03 / COMUNIDADE</small><h3>Suporte</h3><p>Encontre orientações e informações para conseguir ajuda.</p><a href="#suporte">Pedir ajuda ↗</a></article>
+<article class="card"><div class="icon">▦</div><small>04 / ADMINISTRAÇÃO</small><h3>Painel</h3><p>Uma interface preparada para futura integração com o bot.</p><a href="#painel">Ver painel ↗</a></article></div></section>
+<section class="section" id="comandos"><div class="heading"><div><div class="eyebrow">II — ARSENAL</div><h2>ESCOLHA SEU <em>COMANDO.</em></h2></div><p>Pesquise e filtre os comandos cadastrados nesta versão inicial.</p></div>
+<div class="toolbar"><label class="search">⌕ <input id="commandSearch" placeholder="Pesquisar comando..." type="search"></label><div class="filters" id="filters"><button class="active" data-filter="todos">Todos</button><button data-filter="utilidades">Utilidades</button><button data-filter="jogos">Jogos</button><button data-filter="sistema">Sistema</button></div></div>
+<div class="command-list" id="commandList">
+<div class="command" data-category="utilidades"><div><strong>.guts</strong><p>Abre o menu principal do Guts.</p></div><label>UTILIDADES</label><button data-copy=".guts">Copiar ↗</button></div>
+<div class="command" data-category="jogos"><div><strong>.batalha</strong><p>Inicia uma batalha no jogo do bot.</p></div><label>JOGOS</label><button data-copy=".batalha">Copiar ↗</button></div>
+<div class="command" data-category="utilidades"><div><strong>.forca</strong><p>Abre o jogo da forca.</p></div><label>UTILIDADES</label><button data-copy=".forca">Copiar ↗</button></div>
+<div class="command" data-category="sistema"><div><strong>.help</strong><p>Mostra a central de ajuda.</p></div><label>SISTEMA</label><button data-copy=".help">Copiar ↗</button></div></div>
+<p class="note" id="noResults" hidden>Nenhum comando encontrado.</p><p class="note">A lista é inicial. Ajuste os comandos para corresponder aos plugins ativos no seu Guts.</p></section>
+<section class="section" id="novidades"><div class="heading"><div><div class="eyebrow">III — CRÔNICAS</div><h2>AS MARCAS DA <em>EVOLUÇÃO.</em></h2></div><p>Registro de atualizações do Guts Hub e do bot.</p></div>
+<article class="update"><div class="date"><b>23</b><span>DEZ · 2026</span></div><div><label>LANÇAMENTO DO HUB · V1.0</label><h3>O início de uma nova central.</h3><p>Primeira estrutura do site com apresentação, catálogo de comandos, novidades, suporte e prévia do painel.</p></div><strong class="serial">001</strong></article></section>
+<section class="section" id="suporte"><div class="support"><div><div class="eyebrow">IV — CENTRAL DE SUPORTE</div><h2>EM CASO DE DÚVIDA,<br><em>PROCURE O CAMINHO.</em></h2><p>Este espaço será usado para reunir canais oficiais de ajuda e orientações sobre o Guts.</p></div><div><a class="button primary" href="mailto:suporte@gutshub.example">Contato por e-mail ↗</a><p class="note">E-mail demonstrativo. Troque pelo contato real antes de publicar.</p></div></div>
+<div class="faq"><details><summary>O site já controla o bot?</summary><p>Não. Esta versão é uma central informativa. O controle real exige backend seguro, autenticação e integração com a instalação do ManyBot.</p></details><details><summary>Como atualizar os comandos?</summary><p>Edite os itens da seção de comandos em index.html. Preserve os atributos data-category para manter os filtros.</p></details><details><summary>O site funciona no celular?</summary><p>Sim. O layout é responsivo para celular, tablet e computador.</p></details></div></section>
+<section class="section panel-section" id="painel"><div><div class="eyebrow">V — SALA DE CONTROLE</div><h2>O CONTROLE<br><em>COMEÇA AQUI.</em></h2><p>Prévia visual do futuro painel administrativo. A conexão com o ManyBot será desenvolvida separadamente, sem expor tokens ou credenciais no navegador.</p></div>
+<div class="dashboard"><header><b>GUTS / CONTROL</b><span><i></i> INTERFACE DEMO</span></header><div class="dash-body"><aside><b>G</b><span>▦</span><span>⌘</span><span>⚙</span></aside><div class="dash-content"><small>VISÃO GERAL <b>DEMO</b></small><div class="stats"><div><label>PROJETO</label><strong>GUTS</strong><small>Identidade</small></div><div><label>VERSÃO WEB</label><strong>01.0</strong><small>Interface</small></div></div><div class="chart"><label>MÓDULOS <b>PRÉVIA</b></label><div><i style="height:36%"></i><i style="height:61%"></i><i style="height:48%"></i><i style="height:80%"></i><i style="height:56%"></i><i style="height:93%"></i><i style="height:72%"></i><i style="height:100%"></i></div></div></div></div></div></section>
+</main><footer><a class="brand" href="#inicio"><span class="mark">G</span> GUTS<span>HUB</span></a><span>FORJADO PARA O GUTS · <b id="year">2026</b></span><a href="#inicio">VOLTAR AO TOPO ↑</a></footer><div class="toast" id="toast" role="status"></div><script src="script.js"></script></body></html>
